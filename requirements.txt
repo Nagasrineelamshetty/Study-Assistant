@@ -1,0 +1,24 @@
+streamlit
+transformers
+sentence-transformers
+faiss-cpu
+pypdf
+python-multipart
+openai-whisper    # or whisper from huggingface
+torch
+torchaudio
+pillow
+chardet
+chromadb         # optional
+uvicorn          # if using FastAPI
+fastapi          # optional
+PyMuPDF
+pypdf
+openai-whisper
+ffmpeg-python
+openai-whisper
+ffmpeg-python
+transformers
+torch
+pillow
+numpy
