@@ -3,6 +3,11 @@ rag.py
 Retrieval-Augmented Generation utilities.
 Integrates FAISS vector store with embedding model to retrieve relevant chunks.
 """
+import sys
+from pathlib import Path
+
+# Add project root to sys.path
+sys.path.append(str(Path(__file__).resolve().parent.parent.parent))
 
 from typing import List, Dict, Any
 from app.embeddings.embedder import embed_text

@@ -63,7 +63,7 @@ def chunk_transcript(text: str, chunk_size: int = 500, overlap: int = 50) -> Lis
 
 if __name__ == "__main__":
     # Quick test
-    sample_audio = Path(__file__).parent.parent.parent / "demo" / "sample.mp3"
+    sample_audio = Path(__file__).parent.parent.parent / "demo" / "sampleAudio.mp3"
     if sample_audio.exists():
         transcript = transcribe_audio(str(sample_audio))
         print("Transcript length:", len(transcript))
